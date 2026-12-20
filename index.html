@@ -1,9 +1,25 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Games</title><link rel="stylesheet" href="style.css"></head><body><div class="wrap">
-<h1 id="dev">Games</h1><p class="muted">Free, fun puzzle games for Android.</p><div id="apps"></div>
-<footer class="muted"><a href="privacy.html">Privacy Policy</a> · Contact: <span id="mail"></span></footer></div>
-<script>
-fetch('site.json').then(r=>r.json()).then(s=>{document.getElementById('dev').textContent=s.developerName+' Games';document.title=s.developerName+' Games';
-document.getElementById('mail').textContent=s.email;document.getElementById('apps').innerHTML=s.apps.map(a=>`<div class="card"><h2>${a.name}</h2>`+
-(a.playUrl?`<a class="btn" href="${a.playUrl}">Get it on Google Play</a>`:`<p class="muted">Coming soon on Google Play</p>`)+`</div>`).join('')});
-</script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chroma65 Games</title>
+<style>
+  body{margin:0;background:#0E1330;color:#F5F7FF;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:32px 20px}
+  h1{font-size:38px;margin:40px 0 8px}
+  p{color:#b8bfe0;font-size:18px}
+  .card{background:#1d2347;border:1px solid #343c6e;border-radius:24px;padding:28px;margin:28px 0}
+  .card h2{margin:0 0 8px;font-size:28px}
+  a{color:#ffc933}
+</style>
+</head>
+<body>
+  <h1>Chroma65 Games</h1>
+  <p>Free, fun puzzle games for Android.</p>
+  <div class="card">
+    <h2>Chroma Flux 3D</h2>
+    <p>A colourful liquid sort puzzle with 500 levels, mixing magic and cute Buddies. Coming soon on Google Play.</p>
+  </div>
+  <p><a href="privacy.html">Privacy Policy</a> &middot; Contact: shadowstudio009@gmail.com</p>
+</body>
+</html>
